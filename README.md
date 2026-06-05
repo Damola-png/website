@@ -3,10 +3,9 @@
 This is a **plain HTML/CSS/JS** portfolio site built to deploy on **Netlify**.
 
 ## Quick edit checklist
-- Update project descriptions/links in `script.js`
-- Replace placeholder resumes:
-  - `assets/resume-cs.pdf`
-  - `assets/resume-media.pdf`
+- Update project descriptions/links in `index.html`
+- Resume file used across the site:
+  - `Damola_Olayefun_Resume.pdf`
 - Optional: Add 6–12 real photos into `assets/photos/` and update the `photos` list in `script.js`
 
 ## Deploy to Netlify (fast)
