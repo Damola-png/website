@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101110">
+  <meta name="description" content="Adedamola Olayefun’s case study on rubric versioning and role-based review in a Next.js and .NET faculty portfolio platform.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Prinfolio Case Study | Adedamola Olayefun">
+  <meta property="og:description" content="Adedamola Olayefun’s case study on rubric versioning and role-based review in a Next.js and .NET faculty portfolio platform.">
+  <meta property="og:url" content="https://damolaolayefunwebsite.netlify.app/case-study-prinfolio.html">
+  <link rel="canonical" href="https://damolaolayefunwebsite.netlify.app/case-study-prinfolio.html">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <title>Prinfolio Case Study | Adedamola Olayefun</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html#top" aria-label="Adedamola Olayefun, home">
+        <span class="monogram" aria-hidden="true">AO</span><span class="brand-name">Adedamola Olayefun</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>
+        <span class="menu-lines" aria-hidden="true"></span><span>Menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html#top">Home</a>
+        <a href="index.html#projects" aria-current="true">Projects</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#resume">Resume</a>
+        <a class="nav-contact" href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container case-main" id="main" tabindex="-1">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div>
+        <a class="text-link case-back" href="index.html#projects">All projects</a>
+        <p class="kicker">Case study / Full-stack engineering</p>
+        <h1 id="case-title">Prinfolio</h1>
+        <p class="case-subtitle">Faculty evaluation with a clear review history.</p>
+        <p class="case-lede">A team-built platform for faculty portfolios, supporting evidence, rubric publishing, and administrative review.</p>
+      </div>
+      <figure class="project-preview prin-preview case-prin-preview">
+        <div class="prin-graphic" aria-hidden="true"><span>Portfolio</span><span>Rubric</span><span>Review</span></div>
+        <figcaption>Workflow illustration / Preview placeholder</figcaption>
+      </figure>
+    </section>
+
+    <dl class="case-facts">
+      <div><dt>My role</dt><dd>Backend development and frontend integration</dd></div>
+      <div><dt>Stack</dt><dd>Next.js, C# / .NET, REST APIs, SQL, Swagger</dd></div>
+      <div><dt>Scope</dt><dd>Team project / Faculty evaluation</dd></div>
+    </dl>
+
+    <div class="case-layout">
+      <nav class="case-nav" aria-label="On this page" data-scroll-nav>
+        <p class="kicker">On this page</p>
+        <a href="#problem">The problem</a>
+        <a href="#solution">The solution</a>
+        <a href="#contribution">My contribution</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#decisions">Design decisions</a>
+        <a href="#results">Results</a>
+      </nav>
+      <div class="case-story">
+        <section id="problem" class="case-block" data-reveal>
+          <h2>The problem</h2>
+          <p>Faculty evaluation involves evidence, rubrics, and reviews by multiple roles. When these live in separate documents and spreadsheets, it becomes hard to coordinate a review and tell which rubric applied in a given academic year.</p>
+        </section>
+        <section id="solution" class="case-block" data-reveal>
+          <h2>The solution</h2>
+          <p>Faculty assemble portfolios and submit evidence. Reviewers evaluate submissions against published rubrics, and administrators manage definitions and publishing through role-specific workflows.</p>
+        </section>
+        <section id="contribution" class="case-block" data-reveal>
+          <h2>My contribution</h2>
+          <p>I worked on the .NET API for rubric dimensions, scoring levels, publishing, and academic-year versioning. I implemented portfolio-linked rubric snapshots, connected role-based flows to the Next.js frontend, and tested authentication and API workflows with Swagger.</p>
+        </section>
+        <section id="architecture" class="case-block" data-reveal>
+          <h2>Architecture</h2>
+          <figure class="architecture">
+            <ol class="architecture-flow">
+              <li><strong>Next.js</strong><span>Role-specific screens for faculty, reviewers, and admins.</span></li>
+              <li><strong>REST API</strong><span>Endpoints for rubric and review workflows.</span></li>
+              <li><strong>.NET services</strong><span>Application rules and publishing logic.</span></li>
+              <li><strong>SQL storage</strong><span>Academic-year records and rubric snapshots.</span></li>
+            </ol>
+            <figcaption>The frontend uses a REST API backed by .NET services and a SQL data layer.</figcaption>
+          </figure>
+        </section>
+        <section id="decisions" class="case-block" data-reveal>
+          <h2>Design decisions</h2>
+          <ul class="case-list">
+            <li><strong>Snapshots preserve history.</strong> A portfolio keeps the rubric it was evaluated against even when definitions change in a later year.</li>
+            <li><strong>Publishing makes changes explicit.</strong> A published rubric gives reviewers a stable definition for an academic year.</li>
+            <li><strong>Swagger documents the API contract.</strong> The team could test requests and check expected responses while integrating the frontend.</li>
+          </ul>
+        </section>
+        <section id="results" class="case-block" data-reveal>
+          <h2>Results</h2>
+          <p>The platform supports portfolio submissions, evidence management, rubric publishing, and administrative review. I tested authentication and application flows across roles. Broader automated API coverage and performance tuning were identified as follow-up work.</p>
+        </section>
+      </div>
+    </div>
+    <div class="case-next"><span>More applied AI work</span><a class="text-link" href="case-study-echolens.html">Read the EchoLens case study</a></div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-wrap"><a href="index.html#top" class="footer-brand"><span class="monogram" aria-hidden="true">AO</span>Adedamola Olayefun</a><a class="text-link" href="index.html#contact">Contact</a></div>
+  </footer>
+</body>
+</html>

@@ -1,16 +1,13 @@
-# Adedamola Olayefun — Personal Website (Static)
+# Adedamola Olayefun’s portfolio
 
-This is a **plain HTML/CSS/JS** portfolio site built to deploy on **Netlify**.
+This portfolio uses static HTML, CSS, and JavaScript. Netlify publishes this directory with no build command.
 
-## Quick edit checklist
-- Update project descriptions/links in `index.html`
-- Resume file used across the site:
-  - `Damola_Olayefun_Resume.pdf`
-- Optional: Add 6–12 real photos into `assets/photos/` and update the `photos` list in `script.js`
+## Preview locally
 
-## Deploy to Netlify (fast)
-Netlify → **Add new site** → **Deploy manually** (Drag & Drop) → drop the folder (or zip).
+From this directory, run `python -m http.server 8000` and open `http://localhost:8000`.
 
-### Contact form
-This uses **Netlify Forms**. After deployment:
-Netlify Dashboard → Site → **Forms** → view submissions there.
+## Update content
+
+- Edit the homepage in `index.html` and the case studies in `case-study-echolens.html` and `case-study-prinfolio.html`.
+- Replace a labeled project preview by putting a real screenshot in `assets/photos/` and updating the corresponding figure and alt text.
+- Both resume buttons use `Damola_Olayefun_Resume.pdf`. Keep that filename when replacing the PDF.

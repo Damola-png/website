@@ -1,399 +1,262 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Adedamola Olayefun - Applied AI and Software Engineer building intelligent, human-centered products." />
-  <title>Adedamola Olayefun | Applied AI & Software Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101110">
+  <meta name="description" content="Adedamola Olayefun builds human-centered AI and software, from computer vision and retrieval to full-stack tools for real workflows.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Adedamola Olayefun | Applied AI &amp; Software Engineer">
+  <meta property="og:description" content="Selected work in computer vision, retrieval, and full-stack software.">
+  <meta property="og:url" content="https://damolaolayefunwebsite.netlify.app/">
+  <meta property="og:image" content="https://damolaolayefunwebsite.netlify.app/assets/photos/optical-study.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://damolaolayefunwebsite.netlify.app/">
+  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <title>Adedamola Olayefun | Applied AI &amp; Software Engineer</title>
 </head>
 <body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1.2-4-2-6-2.5M15 22v-3.2a2.8 2.8 0 0 0-.8-2.1c2.7-.3 5.6-1.3 5.6-6A4.7 4.7 0 0 0 18.5 7c.1-.3.6-1.6-.2-3.4 0 0-1.1-.4-3.6 1.3a12.4 12.4 0 0 0-6.4 0C5.8 3.2 4.7 3.6 4.7 3.6 4 5.4 4.4 6.7 4.5 7a4.7 4.7 0 0 0-1.3 3.7c0 4.7 2.9 5.7 5.6 6a2.8 2.8 0 0 0-.8 2.1V22"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+    <symbol id="i-vision" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-stack" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-window" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M3 9h18m-15-2.5h.1m3 0h.1"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="m6 8 4 4-4 4m7 0h5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10l-7-7v7h7M8 14h8m-8 3h6"/></symbol>
+  </svg>
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <div class="bg-layers" aria-hidden="true">
-    <div class="orb orb-a"></div>
-    <div class="orb orb-b"></div>
-    <div class="orb orb-c"></div>
-    <div class="grid-mask"></div>
-  </div>
 
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#top">AO</a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav" data-menu-toggle>
-        <span></span>
+      <a class="brand" href="#top" aria-label="Adedamola Olayefun, home">
+        <span class="monogram" aria-hidden="true">AO</span>
+        <span class="brand-name">Adedamola Olayefun</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>
+        <span class="menu-lines" aria-hidden="true"></span><span>Menu</span>
       </button>
-      <nav id="main-nav" class="main-nav" data-menu-panel>
-        <a href="#echolens">EchoLens</a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-scroll-nav>
+        <a href="#top" aria-current="location">Home</a>
         <a href="#projects">Projects</a>
-        <a href="#building">Building</a>
         <a href="#skills">Skills</a>
         <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="Damola_Olayefun_Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
-        <a href="#contact">Contact</a>
+        <a href="#resume">Resume</a>
+        <a class="nav-contact" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
-    <section id="top" class="hero section container">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">Open to AI and Software Engineering Internships</p>
-        <h1>Applied AI and Software Engineer building intelligent user-centered products.</h1>
-        <p class="hero-sub">
-          I am Adedamola Olayefun, a CS and Media student who blends software engineering, communication,
-          and product thinking to build AI systems people can trust and actually use.
-        </p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#echolens">See Star Project</a>
-          <a class="btn btn-secondary" href="https://echolens-bytxts4d3o8yqfg4kra36f.streamlit.app/" target="_blank" rel="noreferrer">Live EchoLens Demo</a>
-          <a class="btn btn-secondary" href="Damola_Olayefun_Resume.pdf" target="_blank" rel="noreferrer">Open Resume</a>
-          <a class="btn btn-secondary" href="https://github.com/Damola-png" target="_blank" rel="noreferrer">GitHub</a>
+  <main id="main" tabindex="-1">
+    <section class="container hero" id="top" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <p class="kicker role">Applied AI &amp; Software Engineer</p>
+        <h1 id="home-title">Adedamola <span>Olayefun</span></h1>
+        <p class="hero-lede">I build intelligent, human-centered software that makes everyday work easier, from finding the right photo to turning incident reports into usable data.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="Damola_Olayefun_Resume.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download Resume</a>
         </div>
-        <ul class="quick-facts">
-          <li>Human-centered AI</li>
-          <li>Computer vision and retrieval systems</li>
-          <li>Ethics-aware product engineering</li>
-          <li>15 public GitHub repositories</li>
-        </ul>
-      </div>
-
-      <aside id="building" class="hero-panel reveal" aria-label="Current build status">
-        <p class="panel-kicker">Currently Building</p>
-        <h2>Shipping in public</h2>
-        <ul>
-          <li><strong>EchoLens</strong> - AI photo retrieval platform with identity and semantic search</li>
-          <li><strong>LiftLog</strong> - elevator incident tracker with import and export workflows</li>
-          <li><strong>RulesBot</strong> - RAG-style board game rules assistant</li>
-          <li>AI fairness auditing experiments</li>
-        </ul>
-        <div class="status-row">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>Active this month</span>
+        <div class="hero-links">
+          <a href="https://github.com/Damola-png" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          <a href="mailto:damola.olayefun@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
         </div>
-      </aside>
+      </div>
+
+      <a class="hero-visual" href="case-study-echolens.html">
+        <img src="assets/photos/optical-study.webp"
+             srcset="assets/photos/optical-study-small.webp 640w, assets/photos/optical-study.webp 1120w"
+             sizes="(max-width: 760px) 94vw, 45vw" width="1120" height="1120" alt="" fetchpriority="high">
+        <div class="hero-visual-caption">
+          <div><span class="kicker">Featured case study</span><span class="visual-title">EchoLens</span></div>
+          <span class="visual-open">Explore case study</span>
+        </div>
+      </a>
     </section>
 
-    <section id="echolens" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Star Project</p>
-        <h2>EchoLens - AI photo retrieval for real event workflows</h2>
-        <p>
-          EchoLens is presented as a product case study, not a school assignment. It combines facial embeddings,
-          semantic search, and an accessible retrieval flow to reduce manual photo hunting across large event galleries.
-        </p>
+    <section class="container section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head" data-reveal>
+        <div><p class="kicker">Projects</p><h2 id="projects-title">Selected work.</h2></div>
+        <p>Computer vision, retrieval, and full-stack software built around real workflows.</p>
       </div>
 
-      <div class="case-grid">
-        <article class="card reveal">
-          <h3>Why I Built This</h3>
-          <p>
-            Event teams often spend hours manually searching folders to find a single person across hundreds of
-            images. I wanted to build a system where users can retrieve relevant photos quickly without technical complexity.
-          </p>
+      <article class="featured-project" id="echolens" aria-labelledby="echolens-title" data-reveal>
+        <div class="featured-copy">
+          <p class="kicker">Computer vision / Photo retrieval</p>
+          <h3 id="echolens-title">EchoLens</h3>
+          <p class="project-lede">Find photos of one person across an event gallery using a reference image.</p>
+          <p>I built the Streamlit workflow from face detection and embedding comparison through match review, confidence filtering, and export.</p>
+          <ul class="tech-list" aria-label="EchoLens technologies"><li>Python</li><li>Streamlit</li><li>Face embeddings</li></ul>
+          <div class="actions project-actions">
+            <a class="button primary" href="case-study-echolens.html">Read case study</a>
+            <a class="text-link" href="https://github.com/Damola-png/EchoLens" target="_blank" rel="noopener noreferrer" aria-label="EchoLens on GitHub">GitHub</a>
+            <a class="text-link" href="https://echolens-bytxts4d3o8yqfg4kra36f.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="EchoLens hosted preview on Streamlit">Hosted preview</a>
+          </div>
+        </div>
+        <figure class="project-preview echo-preview">
+          <img src="assets/photos/echolens-streamlit.webp" width="995" height="531" alt="The EchoLens Streamlit interface with privacy guidance and upload controls for a reference face and event photos" loading="lazy" decoding="async">
+          <figcaption>Streamlit screenshot</figcaption>
+        </figure>
+      </article>
+
+      <div class="project-pair">
+        <article class="project-card" data-reveal>
+          <figure class="project-preview lift-preview">
+            <img src="assets/photos/liftlog-dashboard.webp" width="1186" height="813" alt="LiftLog dashboard showing incident totals and breakdowns by elevator and issue type" loading="lazy" decoding="async">
+            <figcaption>Dashboard screenshot</figcaption>
+          </figure>
+          <div class="card-copy">
+            <p class="kicker">Operations / Analytics</p>
+            <h3>LiftLog</h3>
+            <p>An elevator incident tracker that gives facilities teams a single place to record issues and follow resolutions.</p>
+            <p>I built dashboard KPIs, PDF intake that pre-fills incident forms, and Excel export for reporting.</p>
+            <ul class="tech-list" aria-label="LiftLog technologies"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>OpenAI API</li></ul>
+            <a class="text-link" href="https://github.com/Damola-png/liftlog" target="_blank" rel="noopener noreferrer" aria-label="LiftLog on GitHub">GitHub</a>
+          </div>
         </article>
 
-        <article class="card reveal">
-          <h3>Problem</h3>
-          <p>
-            Manual image retrieval is slow, error-prone, and frustrating at scale. Existing workflows are not designed
-            for identity + intent-driven search across dynamic event galleries.
-          </p>
-        </article>
-
-        <article class="card reveal">
-          <h3>Solution</h3>
-          <p>
-            A searchable pipeline that indexes images using facial embeddings and metadata, then serves ranked results
-            through a clean interface optimized for non-technical users.
-          </p>
-        </article>
-
-        <article class="card reveal">
-          <h3>Architecture</h3>
-          <p>
-            Ingestion, detection, embedding generation, vector indexing, semantic matching, ranked retrieval, then
-            a responsive UI layer. The architecture supports model upgrades without product rewrites.
-          </p>
-        </article>
-
-        <article class="card reveal">
-          <h3>Challenges</h3>
-          <p>
-            Handling variable lighting and image quality, balancing retrieval precision with speed, and introducing
-            privacy-aware handling for sensitive photos and identities.
-          </p>
-        </article>
-
-        <article class="card reveal">
-          <h3>Impact</h3>
-          <p>
-            Processed and searched hundreds of event images using identity-based retrieval and semantic filtering,
-            reducing manual search time and showing clear product potential for media teams.
-          </p>
-        </article>
-
-        <article class="card reveal">
-          <h3>Scalability and Privacy</h3>
-          <p>
-            The pipeline is designed for modular storage and indexing so larger datasets can be added incrementally.
-            Identity data is handled with privacy-aware constraints, minimizing exposure of sensitive outputs.
-          </p>
+        <article class="project-card" data-reveal>
+          <figure class="project-preview prin-preview">
+            <div class="prin-graphic" aria-hidden="true">
+              <span><svg class="icon"><use href="#i-file"/></svg>Portfolio</span>
+              <span><svg class="icon"><use href="#i-stack"/></svg>Rubric</span>
+              <span><svg class="icon"><use href="#i-window"/></svg>Review</span>
+            </div>
+            <figcaption>Workflow illustration / Preview placeholder</figcaption>
+          </figure>
+          <div class="card-copy">
+            <p class="kicker">Full stack / Team project</p>
+            <h3>Prinfolio</h3>
+            <p>A faculty evaluation platform for evidence submissions, rubric publishing, and role-based review.</p>
+            <p>I implemented rubric versioning and portfolio snapshots in the API, integrated workflows with Next.js, and tested access by role.</p>
+            <ul class="tech-list" aria-label="Prinfolio technologies"><li>Next.js</li><li>C# / .NET</li><li>SQL</li><li>Swagger</li></ul>
+            <a class="text-link" href="case-study-prinfolio.html">Read the Prinfolio case study</a>
+          </div>
         </article>
       </div>
 
-    </section>
+      <div class="more-work" id="more-projects">
+        <h3 class="subsection-title" id="building">More projects</h3>
+        <div class="project-trio">
+          <article class="project-card" data-reveal>
+            <figure class="project-preview small-preview rules-preview">
+              <div aria-hidden="true"><span class="mini-book"></span></div>
+              <figcaption>Preview placeholder</figcaption>
+            </figure>
+            <div class="card-copy">
+              <h4>RulesBot</h4>
+              <p>A board-game rules assistant for questions that come up mid-game. I worked on rulebook ingestion, passage retrieval, and answers grounded in the source text.</p>
+              <ul class="tech-list" aria-label="RulesBot technologies"><li>Python</li><li>Gradio</li><li>RAG</li></ul>
+              <a class="text-link" href="https://github.com/Damola-png/RulesBot" target="_blank" rel="noopener noreferrer" aria-label="RulesBot on GitHub">GitHub</a>
+            </div>
+          </article>
 
-    <section id="projects" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">GitHub Project Showcase</p>
-        <h2>Some Of My Best Works</h2>
-        <p>
-          These projects show the range of what I am building across applied AI, retrieval systems,
-          software tooling, dashboards, and human-centered product experiments.
-        </p>
-      </div>
+          <article class="project-card" data-reveal>
+            <figure class="project-preview small-preview convo-preview">
+              <div aria-hidden="true"><span class="mini-bubble"></span><span class="mini-bubble"></span></div>
+              <figcaption>Preview placeholder</figcaption>
+            </figure>
+            <div class="card-copy">
+              <h4>ConvoLens AI</h4>
+              <p>A tool for understanding tone and misunderstandings in dialogue. I built the data preprocessing pipeline and Streamlit interface for sentiment and communication feedback.</p>
+              <ul class="tech-list" aria-label="ConvoLens AI technologies"><li>Python</li><li>Streamlit</li><li>OpenAI API</li></ul>
+              <a class="text-link" href="https://github.com/Damola-png/convolens" target="_blank" rel="noopener noreferrer" aria-label="ConvoLens AI on GitHub">GitHub</a>
+            </div>
+          </article>
 
-      <div class="project-grid">
-        <article class="project-card reveal project-card-featured">
-          <div class="project-meta">
-            <span>Python</span>
-            <span>Computer Vision</span>
-            <span>Streamlit</span>
-          </div>
-          <h3>EchoLens</h3>
-          <p><strong>Problem:</strong> Event teams lose time searching large galleries for photos of one person.</p>
-          <p><strong>Solution:</strong> Built an intelligent event photo search system using face detection, embeddings, confidence filtering, review labels, and export workflows.</p>
-          <p><strong>Why it matters:</strong> It turns a technical AI pipeline into a usable product flow with privacy-aware session defaults and measurable reliability signals.</p>
-          <div class="project-shot" aria-hidden="true"></div>
-          <div class="link-row">
-            <a href="https://github.com/Damola-png/EchoLens" target="_blank" rel="noreferrer">GitHub Repo</a>
-            <a href="https://echolens-bytxts4d3o8yqfg4kra36f.streamlit.app/" target="_blank" rel="noreferrer">Live Demo</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-meta">
-            <span>JavaScript</span>
-            <span>Node</span>
-            <span>Dashboard</span>
-          </div>
-          <h3>LiftLog</h3>
-          <p><strong>Problem:</strong> Elevator incidents need clean tracking, status visibility, and structured reporting.</p>
-          <p><strong>Solution:</strong> Built an incident tracker with dashboard KPIs, entry forms, incident logs, entrapment tracking, PDF import helpers, and Excel export.</p>
-          <p><strong>Why it matters:</strong> It shows practical product engineering for operational workflows, not just a static demo.</p>
-          <div class="project-shot" aria-hidden="true"></div>
-          <div class="link-row">
-            <a href="https://github.com/Damola-png/liftlog" target="_blank" rel="noreferrer">GitHub Repo</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-meta">
-            <span>RAG</span>
-            <span>Python</span>
-            <span>Gradio</span>
-          </div>
-          <h3>RulesBot</h3>
-          <p><strong>Problem:</strong> Board game rulebooks are hard to search during real gameplay.</p>
-          <p><strong>Solution:</strong> Organized a rules assistant around document ingestion, semantic retrieval, rulebook sources, and grounded answer generation.</p>
-          <p><strong>Why it matters:</strong> It demonstrates retrieval-augmented design, source grounding, and user-centered AI assistance.</p>
-          <div class="project-shot" aria-hidden="true"></div>
-          <div class="link-row">
-            <a href="https://github.com/Damola-png/RulesBot" target="_blank" rel="noreferrer">GitHub Repo</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-meta">
-            <span>Python</span>
-            <span>NLP</span>
-            <span>Streamlit</span>
-          </div>
-          <h3>ConvoLens AI</h3>
-          <p><strong>Problem:</strong> People rarely get structured feedback on tone, sentiment, and communication patterns.</p>
-          <p><strong>Solution:</strong> Built a conversation analysis platform for sentiment, interaction quality, misunderstandings, and improvement suggestions.</p>
-          <p><strong>Why it matters:</strong> It connects AI engineering with communication, ethics, and practical feedback loops.</p>
-          <div class="project-shot" aria-hidden="true"></div>
-          <div class="link-row">
-            <a href="https://github.com/Damola-png/convolens" target="_blank" rel="noreferrer">GitHub Repo</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-meta">
-            <span>AI Search</span>
-            <span>Research</span>
-            <span>Internships</span>
-          </div>
-          <h3>The Unofficial Guide</h3>
-          <p><strong>Problem:</strong> Practical CS internship advice is scattered across peer guides, GitHub lists, and discussion threads.</p>
-          <p><strong>Solution:</strong> Curated sources into a knowledge project focused on timing, referrals, online assessments, resumes, and student strategy.</p>
-          <p><strong>Why it matters:</strong> It shows how I turn messy real-world information into a structured AI-ready knowledge base.</p>
-          <div class="project-shot" aria-hidden="true"></div>
-          <div class="link-row">
-            <a href="https://github.com/Damola-png/unofficial-guide" target="_blank" rel="noreferrer">GitHub Repo</a>
-          </div>
-        </article>
+          <article class="project-card" data-reveal>
+            <figure class="project-preview small-preview guide-preview">
+              <div aria-hidden="true"><span class="mini-guide"></span></div>
+              <figcaption>Preview placeholder</figcaption>
+            </figure>
+            <div class="card-copy">
+              <h4>The Unofficial Guide</h4>
+              <p>A knowledge base for students navigating CS internships. I curated and organized scattered advice on application timing, referrals, assessments, and resumes.</p>
+              <ul class="tech-list" aria-label="The Unofficial Guide methods and technologies"><li>Python</li><li>Knowledge base</li></ul>
+              <a class="text-link" href="https://github.com/Damola-png/unofficial-guide" target="_blank" rel="noopener noreferrer" aria-label="The Unofficial Guide on GitHub">GitHub</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="skills" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Technical Depth</p>
-        <h2>Technical Skills</h2>
-        <p>Organized for ATS readability and recruiter scan speed.</p>
+    <section class="container section" id="skills" aria-labelledby="skills-title">
+      <div class="section-head" data-reveal>
+        <div><p class="kicker">Skills</p><h2 id="skills-title">Technical toolkit.</h2></div>
+        <p>Tools I use across AI prototypes, web applications, and team codebases.</p>
       </div>
-
-      <div class="skill-grid">
-        <article class="card reveal">
-          <h3>Languages</h3>
-          <p>Python, Java, JavaScript, SQL, C++</p>
-        </article>
-        <article class="card reveal">
-          <h3>AI/ML</h3>
-          <p>TensorFlow, OpenCV, Streamlit, Scikit-learn, Prompt Engineering, Embedding Search</p>
-        </article>
-        <article class="card reveal">
-          <h3>Web</h3>
-          <p>React, Node.js, HTML5, CSS3, REST APIs</p>
-        </article>
-        <article class="card reveal">
-          <h3>Tools</h3>
-          <p>Git, GitHub, Linux, Raspberry Pi, Cachegrind, Netlify</p>
-        </article>
+      <div class="skills-table" data-reveal>
+        <div class="skill-row"><h3><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Programming languages</h3><ul><li>Python</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>C#</li><li>SQL</li><li>C++</li></ul></div>
+        <div class="skill-row"><h3><svg class="icon" aria-hidden="true"><use href="#i-vision"/></svg>AI &amp; machine learning</h3><ul><li>Computer vision</li><li>OpenCV</li><li>NLP</li><li>Embeddings</li><li>Semantic search</li><li>RAG</li><li>OpenAI API</li><li>TensorFlow</li><li>scikit-learn</li></ul></div>
+        <div class="skill-row"><h3><svg class="icon" aria-hidden="true"><use href="#i-stack"/></svg>Backend development</h3><ul><li>Node.js</li><li>Express</li><li>.NET</li><li>FastAPI</li><li>REST APIs</li><li>SQL databases</li></ul></div>
+        <div class="skill-row"><h3><svg class="icon" aria-hidden="true"><use href="#i-window"/></svg>Frontend development</h3><ul><li>React</li><li>Next.js</li><li>HTML</li><li>CSS</li><li>Streamlit</li><li>Gradio</li></ul></div>
+        <div class="skill-row"><h3><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg>Developer tools</h3><ul><li>Git</li><li>GitHub</li><li>Linux</li><li>Swagger</li><li>Netlify</li></ul></div>
       </div>
     </section>
 
-    <section id="about" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">About</p>
-        <h2>Communication + engineering as a product advantage</h2>
-      </div>
-
-      <div class="two-col">
-        <article class="card reveal">
-          <p>
-            I build usable AI systems, not just model demos. My background in computer science and communication helps
-            me design products that are technically strong and understandable to real users.
-          </p>
-          <p>
-            I am especially interested in intelligent systems where UX, trust, and explainability matter as much as model performance.
-          </p>
-        </article>
-
-        <article class="card reveal">
-          <h3>What makes my profile different</h3>
-          <ul class="list-clean">
-            <li>AI + storytelling mindset for user adoption</li>
-            <li>Comfortable across engineering and product communication</li>
-            <li>Experience in leadership and high-pressure collaboration</li>
-            <li>Focus on building ethical, practical, human-centered systems</li>
-          </ul>
-        </article>
+    <section class="container section about-section" id="about" aria-labelledby="about-title">
+      <figure class="portrait" data-reveal>
+        <img src="assets/photos/adedamola.webp" width="733" height="1100" alt="Adedamola Olayefun" loading="lazy" decoding="async">
+      </figure>
+      <div class="about-copy" data-reveal>
+        <p class="kicker">About</p>
+        <h2 id="about-title">Engineering with an editor’s eye.</h2>
+        <p>I study Computer Science and Mass Communication at Principia College. Reporting and editing for the campus newspaper taught me to listen closely, check assumptions, and explain complicated ideas clearly. I bring that same approach to building software and documenting how it works.</p>
+        <p>As an assistant director at Cedars Camp, I coordinated teams across concurrent programs. That experience informs how I work with teammates and design tools for people who already have a lot to manage.</p>
+        <div class="about-note" id="experience">
+          <h3>CodePath / PathReview</h3>
+          <p>I added ownership validation and regression tests to review creation in an existing FastAPI codebase.</p>
+        </div>
+        <div class="about-note" id="research">
+          <h3>Research interests</h3>
+          <p>Human-centered AI, algorithmic fairness, and how computer vision and multimodal systems are used in media.</p>
+        </div>
       </div>
     </section>
 
-    <section id="research" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Research & Interests</p>
-        <h2>Topics I am actively exploring</h2>
-      </div>
-      <div class="interest-wrap reveal">
-        <span>AI Ethics</span>
-        <span>Human-Centered AI</span>
-        <span>Algorithmic Fairness</span>
-        <span>AI in Media</span>
-        <span>Computer Vision</span>
-        <span>Multimodal Systems</span>
-        <span>Responsible Product Design</span>
+    <section class="container section resume-section" id="resume" aria-labelledby="resume-title">
+      <div class="resume-panel" data-reveal>
+        <div class="resume-heading">
+          <span class="resume-icon" aria-hidden="true"><svg class="icon"><use href="#i-file"/></svg></span>
+          <div><h2 id="resume-title">Resume</h2><p>Education, experience, and selected engineering projects.</p></div>
+        </div>
+        <div class="actions">
+          <a class="button primary" href="Damola_Olayefun_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          <a class="button secondary" href="Damola_Olayefun_Resume.pdf" download><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download PDF</a>
+        </div>
       </div>
     </section>
 
-    <section id="proof" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Social Proof Roadmap</p>
-        <h2>Proof points that compound over time</h2>
-      </div>
-      <div class="two-col">
-        <article class="card reveal">
-          <h3>Current Signals</h3>
-          <ul class="list-clean">
-            <li>Deployed portfolio and live campaign projects</li>
-            <li>Leadership experience in student organizations</li>
-            <li>Consistent hands-on AI and software builds</li>
-          </ul>
-        </article>
-        <article class="card reveal">
-          <h3>Growing This Next</h3>
-          <ul class="list-clean">
-            <li>Hackathons and technical competitions</li>
-            <li>Certifications and short research publications</li>
-            <li>Internship outcomes and recommendation highlights</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="resume" class="section container">
-      <div class="section-head reveal resume-head">
-        <h2>Resume</h2>
-      </div>
-
-      <div class="resume-layout">
-        <article class="card reveal">
-          <h3>Resume Actions</h3>
-          <p>Recruiters should not have to search for your resume. It is one click away.</p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="Damola_Olayefun_Resume.pdf" target="_blank" rel="noreferrer">Open Resume</a>
-            <a class="btn btn-secondary" href="Damola_Olayefun_Resume.pdf" download>Download PDF</a>
-          </div>
-        </article>
-
-        <article class="card reveal">
-          <h3>Resume Preview</h3>
-          <iframe class="resume-frame" src="Damola_Olayefun_Resume.pdf" title="Resume preview"></iframe>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Contact</p>
-        <h2>Let us build AI products that solve real problems</h2>
-      </div>
-      <div class="contact-grid">
-        <a class="contact-card reveal" href="mailto:damolaolayefun@gmail.com">
-          <h3>Email</h3>
-          <p>damolaolayefun@gmail.com</p>
-        </a>
-        <a class="contact-card reveal" href="tel:+13143866732">
-          <h3>Phone</h3>
-          <p>+1 (314) 386-6732</p>
-        </a>
-        <a class="contact-card reveal" href="https://github.com/Damola-png" target="_blank" rel="noreferrer">
-          <h3>GitHub</h3>
-          <p>github.com/Damola-png</p>
-        </a>
-        <a class="contact-card reveal" href="https://damolaolayefunwebsite.netlify.app/" target="_blank" rel="noreferrer">
-          <h3>Live Portfolio</h3>
-          <p>damolaolayefunwebsite.netlify.app</p>
-        </a>
+    <section class="container section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel" data-reveal>
+        <div>
+          <p class="kicker">Contact</p>
+          <h2 id="contact-title">Let’s build something meaningful.</h2>
+          <p>Reach out about software engineering, applied AI, or a project you’d like to discuss.</p>
+          <a class="button primary" href="mailto:damola.olayefun@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Get in touch</a>
+        </div>
+        <address>
+          <p>Adedamola Olayefun</p>
+          <dl class="contact-links">
+            <div><dt>Email</dt><dd><a href="mailto:damola.olayefun@gmail.com">damola.olayefun@gmail.com</a></dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+13143866732">(314) 386-6732</a></dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/Damola-png" target="_blank" rel="noopener noreferrer">github.com/Damola-png</a></dd></div>
+            <div><dt>Website</dt><dd><a href="https://damolaolayefunwebsite.netlify.app/">damolaolayefunwebsite.netlify.app</a></dd></div>
+          </dl>
+        </address>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>Adedamola Olayefun - Applied AI & Software Engineer</p>
-      <p class="footer-meta">Built with HTML, CSS, JavaScript.</p>
-    </div>
+    <div class="container footer-wrap"><a href="#top" class="footer-brand"><span class="monogram" aria-hidden="true">AO</span>Adedamola Olayefun</a><a class="text-link" href="#top">Back to top</a></div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
