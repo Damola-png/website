@@ -66,7 +66,7 @@
         </div>
         <div class="hero-links">
           <a href="https://github.com/Damola-png" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
-          <a href="mailto:damola.olayefun@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
+          <a href="mailto:damolaolayefun@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email me</a>
         </div>
       </div>
 
@@ -107,37 +107,39 @@
       </article>
 
       <div class="project-pair">
-        <article class="project-card" data-reveal>
-          <figure class="project-preview lift-preview">
+        <article class="project-card" id="liftlog" aria-labelledby="liftlog-title" data-reveal>
+          <figure class="project-preview dashboard-preview">
             <img src="assets/photos/liftlog-dashboard.webp" width="1186" height="813" alt="LiftLog dashboard showing incident totals and breakdowns by elevator and issue type" loading="lazy" decoding="async">
             <figcaption>Dashboard screenshot</figcaption>
           </figure>
           <div class="card-copy">
             <p class="kicker">Operations / Analytics</p>
-            <h3>LiftLog</h3>
-            <p>An elevator incident tracker that gives facilities teams a single place to record issues and follow resolutions.</p>
-            <p>I built dashboard KPIs, PDF intake that pre-fills incident forms, and Excel export for reporting.</p>
-            <ul class="tech-list" aria-label="LiftLog technologies"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>OpenAI API</li></ul>
-            <a class="text-link" href="https://github.com/Damola-png/liftlog" target="_blank" rel="noopener noreferrer" aria-label="LiftLog on GitHub">GitHub</a>
+            <h3 id="liftlog-title">LiftLog</h3>
+            <p>I built LiftLog to track incidents across 52 elevator units. Staff can import a security-report PDF, review the pre-filled details, and follow each incident through resolution.</p>
+            <p>The dashboard shows monthly trends and breakdowns by elevator. A separate tracker surfaces passenger entrapments, and annual Excel workbooks support facilities reporting.</p>
+            <ul class="tech-list" aria-label="LiftLog technologies"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>OpenAI API</li></ul>
+            <div class="actions project-actions">
+              <a class="button primary" href="https://liftlog-hcfg.onrender.com/" target="_blank" rel="noopener noreferrer">Open LiftLog</a>
+              <a class="text-link" href="case-study-liftlog.html" aria-label="Read the LiftLog case study">Case study</a>
+              <a class="text-link" href="https://github.com/Damola-png/liftlog" target="_blank" rel="noopener noreferrer" aria-label="LiftLog on GitHub">GitHub</a>
+            </div>
           </div>
         </article>
 
-        <article class="project-card" data-reveal>
-          <figure class="project-preview prin-preview">
-            <div class="prin-graphic" aria-hidden="true">
-              <span><svg class="icon"><use href="#i-file"/></svg>Portfolio</span>
-              <span><svg class="icon"><use href="#i-stack"/></svg>Rubric</span>
-              <span><svg class="icon"><use href="#i-window"/></svg>Review</span>
-            </div>
-            <figcaption>Workflow illustration / Preview placeholder</figcaption>
+        <article class="project-card" id="prinfolio" aria-labelledby="prinfolio-title" data-reveal>
+          <figure class="project-preview dashboard-preview prin-preview">
+            <img src="assets/photos/prinfolio-faculty-evaluation.webp" width="1330" height="809" alt="Prinfolio faculty workspace showing the evaluation overview, review status, and self-assessment progress" loading="lazy" decoding="async">
+            <figcaption>Faculty evaluation workspace</figcaption>
           </figure>
           <div class="card-copy">
             <p class="kicker">Full stack / Team project</p>
-            <h3>Prinfolio</h3>
+            <h3 id="prinfolio-title">Prinfolio</h3>
             <p>A faculty evaluation platform for evidence submissions, rubric publishing, and role-based review.</p>
             <p>I implemented rubric versioning and portfolio snapshots in the API, integrated workflows with Next.js, and tested access by role.</p>
             <ul class="tech-list" aria-label="Prinfolio technologies"><li>Next.js</li><li>C# / .NET</li><li>SQL</li><li>Swagger</li></ul>
-            <a class="text-link" href="case-study-prinfolio.html">Read the Prinfolio case study</a>
+            <div class="actions project-actions">
+              <a class="button secondary" href="case-study-prinfolio.html">Read the Prinfolio case study</a>
+            </div>
           </div>
         </article>
       </div>
@@ -148,7 +150,7 @@
           <article class="project-card" data-reveal>
             <figure class="project-preview small-preview rules-preview">
               <div aria-hidden="true"><span class="mini-book"></span></div>
-              <figcaption>Preview placeholder</figcaption>
+              <figcaption>Project illustration</figcaption>
             </figure>
             <div class="card-copy">
               <h4>RulesBot</h4>
@@ -161,7 +163,7 @@
           <article class="project-card" data-reveal>
             <figure class="project-preview small-preview convo-preview">
               <div aria-hidden="true"><span class="mini-bubble"></span><span class="mini-bubble"></span></div>
-              <figcaption>Preview placeholder</figcaption>
+              <figcaption>Project illustration</figcaption>
             </figure>
             <div class="card-copy">
               <h4>ConvoLens AI</h4>
@@ -174,7 +176,7 @@
           <article class="project-card" data-reveal>
             <figure class="project-preview small-preview guide-preview">
               <div aria-hidden="true"><span class="mini-guide"></span></div>
-              <figcaption>Preview placeholder</figcaption>
+              <figcaption>Project illustration</figcaption>
             </figure>
             <div class="card-copy">
               <h4>The Unofficial Guide</h4>
@@ -207,9 +209,9 @@
       </figure>
       <div class="about-copy" data-reveal>
         <p class="kicker">About</p>
-        <h2 id="about-title">Engineering with an editor’s eye.</h2>
-        <p>I study Computer Science and Mass Communication at Principia College. Reporting and editing for the campus newspaper taught me to listen closely, check assumptions, and explain complicated ideas clearly. I bring that same approach to building software and documenting how it works.</p>
-        <p>As an assistant director at Cedars Camp, I coordinated teams across concurrent programs. That experience informs how I work with teammates and design tools for people who already have a lot to manage.</p>
+        <h2 id="about-title">Computer science &amp; applied AI</h2>
+        <p>I’m a Computer Science major at Principia College focused on applied AI and full-stack development. I built EchoLens to help people find photos in large event galleries and LiftLog to turn elevator incident reports into records that facilities teams can track.</p>
+        <p>On Prinfolio, I worked with a team to build .NET APIs and connect them to a Next.js frontend for faculty evaluations. My Mass Communication background and work as editor-in-chief of <cite>The Pilot</cite> help me listen to users and explain technical decisions clearly.</p>
         <div class="about-note" id="experience">
           <h3>CodePath / PathReview</h3>
           <p>I added ownership validation and regression tests to review creation in an existing FastAPI codebase.</p>
@@ -240,15 +242,15 @@
           <p class="kicker">Contact</p>
           <h2 id="contact-title">Let’s build something meaningful.</h2>
           <p>Reach out about software engineering, applied AI, or a project you’d like to discuss.</p>
-          <a class="button primary" href="mailto:damola.olayefun@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Get in touch</a>
+          <a class="button primary" href="mailto:damolaolayefun@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Get in touch</a>
         </div>
         <address>
           <p>Adedamola Olayefun</p>
           <dl class="contact-links">
-            <div><dt>Email</dt><dd><a href="mailto:damola.olayefun@gmail.com">damola.olayefun@gmail.com</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:damolaolayefun@gmail.com">damolaolayefun@gmail.com</a></dd></div>
             <div><dt>Phone</dt><dd><a href="tel:+13143866732">(314) 386-6732</a></dd></div>
             <div><dt>GitHub</dt><dd><a href="https://github.com/Damola-png" target="_blank" rel="noopener noreferrer">github.com/Damola-png</a></dd></div>
-            <div><dt>Website</dt><dd><a href="https://damolaolayefunwebsite.netlify.app/">damolaolayefunwebsite.netlify.app</a></dd></div>
+            <div><dt>Website</dt><dd><a href="https://damola-olayefun-journalism.onrender.com/">Journalism portfolio</a></dd></div>
           </dl>
         </address>
       </div>

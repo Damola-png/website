@@ -42,7 +42,7 @@
   <main class="container case-main" id="main" tabindex="-1">
     <section class="case-hero" aria-labelledby="case-title">
       <div>
-        <a class="text-link case-back" href="index.html#projects">All projects</a>
+        <a class="text-link case-back" href="index.html#echolens">Back to EchoLens in Projects</a>
         <p class="kicker">Case study / Computer vision</p>
         <h1 id="case-title">EchoLens</h1>
         <p class="case-subtitle">One reference photo. A gallery of possible matches.</p>
@@ -86,9 +86,12 @@
         <section id="solution" class="case-block" data-reveal>
           <h2>My solution</h2>
           <p>I built a workflow that starts with a photo the user already has. The app surfaces candidate photos in a gallery and lets the user filter by match confidence, review uncertain candidates, and export the results.</p>
-          <figure class="project-preview echo-preview case-preview">
+          <figure class="case-screenshot">
             <img src="assets/photos/echolens-streamlit.webp" width="995" height="531" alt="EchoLens in Streamlit, showing a privacy sidebar, a face-matching dependency notice, and the two upload panels" loading="lazy" decoding="async">
-            <figcaption>Streamlit screenshot</figcaption>
+            <figcaption>
+              <span>EchoLens in Streamlit</span>
+              <a class="text-link" href="assets/photos/echolens-streamlit.webp" target="_blank" rel="noopener" aria-label="View the full-size EchoLens screenshot">View full size</a>
+            </figcaption>
           </figure>
         </section>
 
@@ -127,7 +130,10 @@
         </section>
       </div>
     </div>
-    <div class="case-next"><span>More full-stack work</span><a class="text-link" href="case-study-prinfolio.html">Read the Prinfolio case study</a></div>
+    <nav class="case-next" aria-label="Explore case studies">
+      <a class="text-link" href="index.html#projects">All projects</a>
+      <a class="text-link" href="case-study-liftlog.html">Next case study · LiftLog</a>
+    </nav>
   </main>
   <footer class="site-footer">
     <div class="container footer-wrap"><a href="index.html#top" class="footer-brand"><span class="monogram" aria-hidden="true">AO</span>Adedamola Olayefun</a><a class="text-link" href="index.html#contact">Contact</a></div>
